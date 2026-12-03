@@ -1,0 +1,40 @@
+# Python virtual environments (never share across Windows/Ubuntu)
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Heavy local model weights (re-download on Ubuntu via download_models.py)
+models/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Local Qdrant vector database storage & locks
+qdrant_storage/
+*.lock
+
+# Datasets (keep large or sensitive JSON/SQL/CSV files out of git)
+data/*
+!data/.gitkeep
+
+# Secrets & environment variables
+.env
+.env.*
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
